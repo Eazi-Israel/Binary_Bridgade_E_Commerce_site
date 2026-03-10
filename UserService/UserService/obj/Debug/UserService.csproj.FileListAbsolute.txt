@@ -1,0 +1,28 @@
+C:\Users\AaRON\Documents\UJ Documents\Computer Science & Informatics\Informatics\2025\IFM02B2\Campus Gear Project\UserService\obj\Debug\UserService.csproj.AssemblyReference.cache
+C:\Users\AaRON\Documents\UJ Documents\Computer Science & Informatics\Informatics\2025\IFM02B2\Campus Gear Project\UserService\obj\Debug\UserService.csproj.CoreCompileInputs.cache
+C:\Users\AaRON\Documents\UJ Documents\Computer Science & Informatics\Informatics\2025\IFM02B2\Campus Gear Project\UserService\bin\UserService.dll.config
+C:\Users\AaRON\Documents\UJ Documents\Computer Science & Informatics\Informatics\2025\IFM02B2\Campus Gear Project\UserService\bin\UserService.dll
+C:\Users\AaRON\Documents\UJ Documents\Computer Science & Informatics\Informatics\2025\IFM02B2\Campus Gear Project\UserService\bin\UserService.pdb
+C:\Users\AaRON\Documents\UJ Documents\Computer Science & Informatics\Informatics\2025\IFM02B2\Campus Gear Project\UserService\obj\Debug\UserService.dll
+C:\Users\AaRON\Documents\UJ Documents\Computer Science & Informatics\Informatics\2025\IFM02B2\Campus Gear Project\UserService\obj\Debug\UserService.pdb
+C:\Users\HP\Desktop\UserService\bin\UserService.dll.config
+C:\Users\HP\Desktop\UserService\bin\UserService.dll
+C:\Users\HP\Desktop\UserService\bin\UserService.pdb
+C:\Users\HP\Desktop\UserService\obj\Debug\UserService.csproj.AssemblyReference.cache
+C:\Users\HP\Desktop\UserService\obj\Debug\UserService.csproj.CoreCompileInputs.cache
+C:\Users\HP\Desktop\UserService\obj\Debug\UserService.dll
+C:\Users\HP\Desktop\UserService\obj\Debug\UserService.pdb
+C:\Users\samke\OneDrive\Desktop\New folder\IFM02B2\Binary Brigade Project\UserService\UserService\bin\UserService.dll.config
+C:\Users\samke\OneDrive\Desktop\New folder\IFM02B2\Binary Brigade Project\UserService\UserService\bin\UserService.dll
+C:\Users\samke\OneDrive\Desktop\New folder\IFM02B2\Binary Brigade Project\UserService\UserService\bin\UserService.pdb
+C:\Users\samke\OneDrive\Desktop\New folder\IFM02B2\Binary Brigade Project\UserService\UserService\obj\Debug\UserService.csproj.AssemblyReference.cache
+C:\Users\samke\OneDrive\Desktop\New folder\IFM02B2\Binary Brigade Project\UserService\UserService\obj\Debug\UserService.csproj.CoreCompileInputs.cache
+C:\Users\samke\OneDrive\Desktop\New folder\IFM02B2\Binary Brigade Project\UserService\UserService\obj\Debug\UserService.dll
+C:\Users\samke\OneDrive\Desktop\New folder\IFM02B2\Binary Brigade Project\UserService\UserService\obj\Debug\UserService.pdb
+C:\Users\HP\Desktop\Binary Brigade Project\UserService\UserService\bin\UserService.dll.config
+C:\Users\HP\Desktop\Binary Brigade Project\UserService\UserService\bin\UserService.dll
+C:\Users\HP\Desktop\Binary Brigade Project\UserService\UserService\bin\UserService.pdb
+C:\Users\HP\Desktop\Binary Brigade Project\UserService\UserService\obj\Debug\UserService.csproj.AssemblyReference.cache
+C:\Users\HP\Desktop\Binary Brigade Project\UserService\UserService\obj\Debug\UserService.csproj.CoreCompileInputs.cache
+C:\Users\HP\Desktop\Binary Brigade Project\UserService\UserService\obj\Debug\UserService.dll
+C:\Users\HP\Desktop\Binary Brigade Project\UserService\UserService\obj\Debug\UserService.pdb

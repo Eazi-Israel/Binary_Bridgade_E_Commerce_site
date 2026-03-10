@@ -1,0 +1,70 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\AaRON\\Documents\\UJ Documents\\Computer Science \u0026 Informatics\\Informatics\\2025\\IFM02B2\\Campus Gear Project\\UserService\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8CA15995-A669-47B1-9886-A01CEF3642AB}|UserService.csproj|c:\\users\\aaron\\documents\\uj documents\\computer science \u0026 informatics\\informatics\\2025\\ifm02b2\\campus gear project\\userservice\\dataclasses1.dbml||{B465B5AD-8799-4507-B90A-EE29ACF36AF9}|",
+      "RelativeMoniker": "D:0:0:{8CA15995-A669-47B1-9886-A01CEF3642AB}|UserService.csproj|solutionrelative:dataclasses1.dbml||{B465B5AD-8799-4507-B90A-EE29ACF36AF9}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CA15995-A669-47B1-9886-A01CEF3642AB}|UserService.csproj|C:\\Users\\AaRON\\Documents\\UJ Documents\\Computer Science \u0026 Informatics\\Informatics\\2025\\IFM02B2\\Campus Gear Project\\UserService\\userservice.svc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8CA15995-A669-47B1-9886-A01CEF3642AB}|UserService.csproj|solutionrelative:userservice.svc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CA15995-A669-47B1-9886-A01CEF3642AB}|UserService.csproj|C:\\Users\\AaRON\\Documents\\UJ Documents\\Computer Science \u0026 Informatics\\Informatics\\2025\\IFM02B2\\Campus Gear Project\\UserService\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8CA15995-A669-47B1-9886-A01CEF3642AB}|UserService.csproj|solutionrelative:iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DataClasses1.dbml",
+              "DocumentMoniker": "C:\\Users\\AaRON\\Documents\\UJ Documents\\Computer Science \u0026 Informatics\\Informatics\\2025\\IFM02B2\\Campus Gear Project\\UserService\\DataClasses1.dbml",
+              "RelativeDocumentMoniker": "DataClasses1.dbml",
+              "ToolTip": "C:\\Users\\AaRON\\Documents\\UJ Documents\\Computer Science \u0026 Informatics\\Informatics\\2025\\IFM02B2\\Campus Gear Project\\UserService\\DataClasses1.dbml*",
+              "RelativeToolTip": "DataClasses1.dbml*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001722|",
+              "WhenOpened": "2025-09-02T11:39:08.597Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UserService.svc.cs",
+              "DocumentMoniker": "C:\\Users\\AaRON\\Documents\\UJ Documents\\Computer Science \u0026 Informatics\\Informatics\\2025\\IFM02B2\\Campus Gear Project\\UserService\\UserService.svc.cs",
+              "RelativeDocumentMoniker": "UserService.svc.cs",
+              "ToolTip": "C:\\Users\\AaRON\\Documents\\UJ Documents\\Computer Science \u0026 Informatics\\Informatics\\2025\\IFM02B2\\Campus Gear Project\\UserService\\UserService.svc.cs",
+              "RelativeToolTip": "UserService.svc.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAACkAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T01:17:05.229Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IUserService.cs",
+              "DocumentMoniker": "C:\\Users\\AaRON\\Documents\\UJ Documents\\Computer Science \u0026 Informatics\\Informatics\\2025\\IFM02B2\\Campus Gear Project\\UserService\\IUserService.cs",
+              "RelativeDocumentMoniker": "IUserService.cs",
+              "ToolTip": "C:\\Users\\AaRON\\Documents\\UJ Documents\\Computer Science \u0026 Informatics\\Informatics\\2025\\IFM02B2\\Campus Gear Project\\UserService\\IUserService.cs",
+              "RelativeToolTip": "IUserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T01:16:40.184Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
